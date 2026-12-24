@@ -13,6 +13,7 @@
     "dev:api": "node --watch server/index.ts",
     "dev:web": "vite",
     "build": "vite build",
+    "build:online": "vite build --mode online",
     "typecheck": "tsc --noEmit",
     "test": "node --test tests/floor.test.ts tests/sw.test.ts",
     "test:ui": "npm run build && node tests/ui.ts"
@@ -23,6 +24,8 @@
   },
   "devDependencies": {
     "@fontsource-variable/space-grotesk": "^5.3.1",
+    "@noble/hashes": "^2.5.1",
+    "@sqlite.org/sqlite-wasm": "^3.55.0-build1",
     "@tailwindcss/vite": "^4.3.5",
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.12",
@@ -32,6 +35,8 @@
     "@types/three": "^0.188.0",
     "@vitejs/plugin-react": "^6.3.1",
     "@zxing/library": "^0.23.0",
+    "buffer": "^6.0.3",
+    "fflate": "^0.8.4",
     "lucide-react": "^1.95.0",
     "pngjs": "^7.0.0",
     "puppeteer-core": "^26.3.0",

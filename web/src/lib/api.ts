@@ -1,10 +1,12 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { call } from './link';
+export { ONLINE, qrUrl } from './link';
 
 export type Row = Record<string, any>;
 
 class Refused extends Error { status: number; constructor(m: string, status: number) { super(m); this.status = status; } }
 async function send(method: string, path: string, headers: Record<string, string>, body: BodyInit | undefined, broken: string) {
-  let r: Response; try { r = await fetch(`/api${path}`, { method, headers, body }); } catch { throw new Error(broken); }
+  let r: Response; try { r = await call(path, { method, headers, body }); } catch { throw new Error(broken); }
   const data = await r.json().catch(() => null);
   if (!r.ok) throw new Refused(data?.error ?? `Request failed (${r.status})`, r.status);
   if (method !== 'GET') void check(); // show the result of one's own action at once
@@ -46,7 +48,6 @@ export function useApi<T = any>(path: string | null) {
   return { data: current ? state.data : null, error: current ? state.error : null };
 }
 
-export const qrUrl = (text: string) => `/api/qr?text=${encodeURIComponent(text)}`;
 export const when = (s: string) => new Date(s).toLocaleString([], { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
 export const clock = (s: string) => new Date(s).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
 /** How long a piece has not moved. */

@@ -24,7 +24,7 @@ export const state = () => ({ running, speed, travel: SPEED[speed].travel, byHan
 export function control(b: { action?: unknown; speed?: unknown; station?: unknown; byHand?: unknown }) {
   if (typeof b.speed === 'string' && b.speed in SPEED) speed = b.speed;
   if (typeof b.station === 'string' && station(b.station)) { if (b.byHand) byHand.add(b.station); else byHand.delete(b.station); }
-  if (b.action === 'start') { running = true; watched(); clearInterval(timer); timer = setInterval(tick, TICK); timer.unref(); tick(); }
+  if (b.action === 'start') { running = true; watched(); clearInterval(timer); timer = setInterval(tick, TICK); timer.unref?.(); tick(); }
   if (b.action === 'pause' || b.action === 'reset') stop();
   if (b.action === 'reset') { for (const o of all('SELECT id FROM fl_orders WHERE demo = 1')) deleteOrder(o.id); slips.clear(); byHand.clear(); nextSku = 0; }
 }

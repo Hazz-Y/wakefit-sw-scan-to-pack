@@ -102,6 +102,14 @@ After adding products: `node tools/pictures.ts` makes the pictures that are miss
 The earlier scan-to-pack for batch stickers (SW Auto Expander Excel): scan the JO, scan its pieces, box complete.
 Rules from the SW Tracker handover: scans are never deleted (**Undo** only cancels), and uploading the Excel again keeps all scans.
 
+## Online version (Vercel)
+
+Vercel builds it from GitHub on every push (`vercel.json`, `npm run build:online`). It is the same app: the server and its database run inside the browser (`online/`).
+
+- Orders and scans are kept in that browser only. Tabs of one browser share them; other computers do not see them. For the shop floor, run `start.cmd` on one computer.
+- Each new browser chooses its own admin PIN.
+- Check it: `npm run build:online`, then `node tests/online.ts`.
+
 ## Good to know
 
 - Data is in `data/packing.db`. Copy this file to back up.

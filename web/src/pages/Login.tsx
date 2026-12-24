@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { post, type Row } from '../lib/api';
+import { ONLINE, post, type Row } from '../lib/api';
 import { Button, Problem } from '../ui';
 
 /** First open: choose the master admin PIN. Later: choose who you are and type the PIN. */
@@ -20,6 +20,7 @@ export function Login({ me, onIn }: { me: Row; onIn: () => void }) {
         {me.setup && <label className="block font-semibold">The same PIN again<input type="password" inputMode="numeric" autoComplete="new-password" value={again} onChange={(e) => setAgain(e.target.value)} className={field} /></label>}
         {problem && <Problem>{problem}</Problem>}
         <Button type="submit" kind="primary" big className="w-full" disabled={busy || !pin}>{me.setup ? 'Save and open' : 'Sign in'}</Button>
+        {ONLINE && <p className="text-muted">Online version: orders and scans are kept in this browser only. Other computers do not see them.</p>}
       </form>
     </main>);
 }
