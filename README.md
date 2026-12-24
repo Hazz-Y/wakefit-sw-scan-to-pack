@@ -2,6 +2,27 @@
 
 Tracks every solid wood piece from the first machine to the packing line, with a new QR label at each step.
 
+## Overview
+
+Full presentation: [Scan-to-Pack.pptx](Scan-to-Pack.pptx)
+
+![A new QR at every machine](docs/images/slide-idea.jpg)
+![The SW floor, live on one screen](docs/images/slide-live-floor.jpg)
+![How a new QR protects](docs/images/slide-protection.jpg)
+![Six example products](docs/images/slide-products.jpg)
+![Compared with other ways of tracking](docs/images/slide-compare.jpg)
+![Other furniture makers](docs/images/slide-others.jpg)
+
+## Dashboard
+
+| Live map | Orders |
+| --- | --- |
+| ![Live map](docs/images/dashboard-live-map.jpg) | ![Orders](docs/images/dashboard-orders.jpg) |
+| **Machine screen** | **Wrong machine** |
+| ![Machine screen](docs/images/dashboard-machine.jpg) | ![Wrong machine](docs/images/dashboard-wrong-machine.jpg) |
+| **Packing line** | **Track one piece** |
+| ![Packing line](docs/images/dashboard-packing.jpg) | ![Track](docs/images/dashboard-track.jpg) |
+
 ## Start
 
 Double-click `start.cmd`. It opens http://localhost:4200. (Needs Node.js 24 or later.)
