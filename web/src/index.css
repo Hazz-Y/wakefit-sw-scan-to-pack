@@ -1,0 +1,48 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/space-grotesk';
+
+@theme {
+  --font-sans: 'Space Grotesk Variable', 'Segoe UI', sans-serif;
+  --color-dusk: #49345f;
+  --color-night: #382747;
+  --color-lavender: #eee6f3;
+  --color-paper: #faf9f7;
+  --color-ink: #29252d;
+  --color-muted: #6b6472;
+  --color-line: #e6e0e9;
+  --color-ok: #1f7a4d;
+  --color-bad: #b3261e;
+  --color-warn: #8a5a00;
+  --color-busy: #2563a8;
+  --color-idle: #726b79;
+}
+body { @apply bg-paper text-ink antialiased; font-size: 14px; }
+button:not(:disabled) { cursor: pointer; }
+@layer base { :focus-visible { outline: 2px solid #8a63b0; outline-offset: 2px; } }
+.nums { font-variant-numeric: tabular-nums; }
+
+/* The live map */
+.dot { stroke: #fff; stroke-width: 1; cursor: pointer; }
+.dot:hover { stroke: #29252d; stroke-width: 1.4; }
+.dot-work { stroke: #29252d; stroke-width: 0.8; animation: work 1.2s ease-in-out infinite; }
+.dot-chosen { stroke: #29252d; stroke-width: 2.4; }
+.dot-lost { stroke: #b3261e; stroke-width: 7; }
+@keyframes work { 50% { fill-opacity: 0.55; } }
+.station { cursor: pointer; outline: none; }
+.station:hover .machine, .station:focus-visible .machine { stroke-width: 2.4; }
+.machine { transition: fill 0.4s; }
+.map-3d { background: radial-gradient(120% 90% at 50% 30%, #6d5490 0%, #49345f 45%, #2a1c38 100%); }
+.chip-3d { will-change: transform; }
+.photo-card { animation: photo 0.18s ease-out; transform-origin: 0 60%; }
+@keyframes photo { from { opacity: 0; transform: scale(0.8); } }
+@media (prefers-reduced-motion: reduce) { .animate-spin, .dot-work, .photo-card { animation: none; } }
+@media print {
+  @page { size: A4; margin: 10mm; }
+  body { background: #fff; }
+  main { padding: 0 !important; }
+  .no-print { display: none !important; }
+  .sheet + .sheet { break-before: page; }
+  /* One sticker per page of the label printer */
+  @page sticker { size: 100mm 60mm; margin: 0; }
+  .sticker { page: sticker; break-after: page; width: 100mm; height: 59.5mm; border: 0 !important; border-radius: 0 !important; margin: 0 !important; }
+}

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+data/
+.env
+*.log
+
+# Not for GitHub: company source files and older versions
+*.zip
+*.xlsx
+*.pdf
+/*.png
+/*.jpeg

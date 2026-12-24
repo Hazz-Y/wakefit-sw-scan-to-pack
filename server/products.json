@@ -1,0 +1,1519 @@
+[
+ {
+  "sku": "Unis (Cobbler) 4S DT-R1",
+  "parts": [
+   {
+    "code": "1-1A",
+    "name": "Top panel",
+    "material": "Sheesham Wood-EL",
+    "size": "790 × 1190 × 25",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "HR",
+      "work": "HR-C12 + HR-EXP"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1-1B",
+    "name": "Side Rail - Long",
+    "material": "Sheesham Wood-EL",
+    "size": "1037 × 60 × 25",
+    "qty": 2,
+    "route": [
+     {
+      "station": "ROVER",
+      "work": "R"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1-1C",
+    "name": "Side Rail - Short",
+    "material": "Sheesham Frame",
+    "size": "637 × 60 × 25",
+    "qty": 2,
+    "route": [
+     {
+      "station": "ROVER",
+      "work": "R"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1-1D",
+    "name": "Corner Block",
+    "material": "Sheesham Frame",
+    "size": "570 × 60 × 25",
+    "qty": 1,
+    "route": [
+     {
+      "station": "DMS",
+      "work": "DMS"
+     },
+     {
+      "station": "VTAP",
+      "work": "VT-CR140"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "2-2A",
+    "name": "Leg",
+    "material": "Sheesham Frame",
+    "size": "725 × 50 × 50",
+    "qty": 4,
+    "route": [
+     {
+      "station": "BACCI",
+      "work": "Bacci"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "sku": "Arixa(Snupin) 6 Seater DT-R0",
+  "parts": [
+   {
+    "code": "D-1A",
+    "name": "Top Panel",
+    "material": "Sheesham Veneer+MDF+Bal Veneer",
+    "size": "1500 × 900 × 18",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "HR",
+      "work": "HR C12X12 + HR-EXP"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "D-1B",
+    "name": "Long Rail",
+    "material": "Sheesham wood-EL",
+    "size": "1075 × 70 × 18",
+    "qty": 2,
+    "route": [
+     {
+      "station": "HR",
+      "work": "HRC8"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "D-1C",
+    "name": "Short Rail",
+    "material": "Sheesham wood-EL",
+    "size": "475 × 70 × 18",
+    "qty": 2,
+    "route": [
+     {
+      "station": "HR",
+      "work": "HRC8"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "D-1D",
+    "name": "DT_Corner Block",
+    "material": "Sheesham Frame",
+    "size": "570 × 60 × 25",
+    "qty": 1,
+    "route": [
+     {
+      "station": "DMS",
+      "work": "DMS"
+     },
+     {
+      "station": "VTAP",
+      "work": "VT-CR140"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "2-2A",
+    "name": "Leg",
+    "material": "Sheesham wood-EL",
+    "size": "771 × 300 × 36",
+    "qty": 1,
+    "route": [
+     {
+      "station": "BEAM",
+      "work": "Beam Saw"
+     },
+     {
+      "station": "BACCI",
+      "work": "Bacci"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "2-2B",
+    "name": "Leg Cross",
+    "material": "Sheesham wood-EL",
+    "size": "462 × 119 × 18",
+    "qty": 1,
+    "route": [
+     {
+      "station": "ROVER",
+      "work": "R"
+     },
+     {
+      "station": "HR",
+      "work": "HR CU"
+     },
+     {
+      "station": "VTAP",
+      "work": "V TAP"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "sku": "Melora (Peaberry) Coffee Table_R2",
+  "parts": [
+   {
+    "code": "1-1A",
+    "name": "Top Board",
+    "material": "Sheesham Wood-EL",
+    "size": "1148 × 450 × 16",
+    "qty": 1,
+    "route": [
+     {
+      "station": "HR",
+      "work": "HR - C12"
+     },
+     {
+      "station": "HS",
+      "work": "HS"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1-1B",
+    "name": "Baten Short",
+    "material": "Sheesham Frame",
+    "size": "418 × 55 × 16",
+    "qty": 2,
+    "route": [
+     {
+      "station": "HR",
+      "work": "HR 3X3"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1-1C",
+    "name": "Baten Long",
+    "material": "Sheesham Wood-EL",
+    "size": "1148 × 55 × 16",
+    "qty": 2,
+    "route": [
+     {
+      "station": "HR",
+      "work": "HR 3X3"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1-1D",
+    "name": "Board Connecting Member",
+    "material": "Sheesham Wood-EL",
+    "size": "418 × 55 × 16",
+    "qty": 1,
+    "route": [
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1-1E",
+    "name": "Support Block",
+    "material": "Sheesham Wood-EL",
+    "size": "60 × 16 × 16",
+    "qty": 14,
+    "route": [
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "3-3A",
+    "name": "LEG",
+    "material": "Sheesham Wood-EL",
+    "size": "372 × 270 × 16",
+    "qty": 4,
+    "route": [
+     {
+      "station": "BACCI",
+      "work": "BACCI"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "3-3B",
+    "name": "Shelf connecting member",
+    "material": "Sheesham Wood-EL",
+    "size": "418 × 189 × 16",
+    "qty": 2,
+    "route": [
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "5-5A",
+    "name": "CT_Panel 1",
+    "material": "Sheesham Wood-EL",
+    "size": "398 × 290 × 16",
+    "qty": 4,
+    "route": [
+     {
+      "station": "BACCI",
+      "work": "BACCI"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "5-5B",
+    "name": "CT_Panel 2",
+    "material": "Sheesham Wood-EL",
+    "size": "290 × 366 × 16",
+    "qty": 4,
+    "route": [
+     {
+      "station": "BACCI",
+      "work": "BACCI"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "5-5C-1",
+    "name": "CT_Panel 3",
+    "material": "MDF",
+    "size": "362 × 362 × 11",
+    "qty": 2,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "5-5D",
+    "name": "CT_Beading",
+    "material": "Sheesham Wood-EL",
+    "size": "250 × 16 × 16",
+    "qty": 8,
+    "route": [
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "5-5E",
+    "name": "Stool Corner Block",
+    "material": "Sheesham Wood-EL",
+    "size": "440 × 35 × 25",
+    "qty": 4,
+    "route": [
+     {
+      "station": "DMS",
+      "work": "DMS"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "sku": "Lattera ( Celestium)- CT_D0",
+  "parts": [
+   {
+    "code": "1.02A-1.02A",
+    "name": "Bottom Shelf",
+    "material": "Sheesham Veneer+18mm Ply+Bal Veneer",
+    "size": "1077 × 430 × 18",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1.02B-1.02B",
+    "name": "Bottom Shelf Frame Front & Back",
+    "material": "Sheesham Veneer+18mm Ply+Bal Veneer",
+    "size": "1077 × 40 × 18",
+    "qty": 2,
+    "route": [
+     {
+      "station": "VTAP",
+      "work": "VTAP"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1.03A-1.03A",
+    "name": "Leg Front_RH & Back_LH",
+    "material": "Teak Wood-EL",
+    "size": "462 × 48 × 48",
+    "qty": 1,
+    "route": [
+     {
+      "station": "LATHE",
+      "work": "Lathe"
+     },
+     {
+      "station": "MORT",
+      "work": "M"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1.03B-1.03B",
+    "name": "Leg Back_RH & Front_ LH",
+    "material": "Teak Wood-EL",
+    "size": "462 × 48 × 48",
+    "qty": 1,
+    "route": [
+     {
+      "station": "LATHE",
+      "work": "Lathe"
+     },
+     {
+      "station": "MORT",
+      "work": "M"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1.03C-1.03C",
+    "name": "Side Panel_RH",
+    "material": "Sheesham Veneer+18mm Ply+Bal Veneer",
+    "size": "510 × 167 × 18",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1.03D-1.03D",
+    "name": "Bottom Side Frame",
+    "material": "Teak Wood-EL",
+    "size": "492 × 45 × 18",
+    "qty": 1,
+    "route": [
+     {
+      "station": "VTAP",
+      "work": "VTAP"
+     },
+     {
+      "station": "PADE",
+      "work": "Pade"
+     },
+     {
+      "station": "PS",
+      "work": "PS"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1.04A-1.04A",
+    "name": "Leg Back_RH & Front_ LH",
+    "material": "Teak Wood-EL",
+    "size": "462 × 48 × 48",
+    "qty": 2,
+    "route": [
+     {
+      "station": "LATHE",
+      "work": "Lathe"
+     },
+     {
+      "station": "MORT",
+      "work": "M"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1.04B-1.04B",
+    "name": "Leg Front_RH & Back_LH",
+    "material": "Teak Wood-EL",
+    "size": "462 × 48 × 48",
+    "qty": 2,
+    "route": [
+     {
+      "station": "LATHE",
+      "work": "Lathe"
+     },
+     {
+      "station": "MORT",
+      "work": "M"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1.04C-1.04C",
+    "name": "Side Panel_LH",
+    "material": "Sheesham Veneer+18mm Ply+Bal Veneer",
+    "size": "510 × 167 × 18",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1.04D-1.04D",
+    "name": "Bottom Side Frame",
+    "material": "Teak Wood-EL",
+    "size": "492 × 45 × 18",
+    "qty": 1,
+    "route": [
+     {
+      "station": "VTAP",
+      "work": "VTAP"
+     },
+     {
+      "station": "PADE",
+      "work": "Pade"
+     },
+     {
+      "station": "PS",
+      "work": "PS"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1.07A-1.07A",
+    "name": "Drawer Fascia",
+    "material": "Teak Wood-EL",
+    "size": "523.5 × 144 × 18",
+    "qty": 2,
+    "route": [
+     {
+      "station": "ROVER",
+      "work": "R"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1.07B-1.07B",
+    "name": "Long Beading",
+    "material": "Teak Wood-EL",
+    "size": "464.5 × 15 × 15",
+    "qty": 4,
+    "route": [
+     {
+      "station": "DMS",
+      "work": "DMS"
+     },
+     {
+      "station": "SM",
+      "work": "SM"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1.07C-1.07C",
+    "name": "Beading",
+    "material": "Teak Wood-EL",
+    "size": "97 × 15 × 15",
+    "qty": 4,
+    "route": [
+     {
+      "station": "DMS",
+      "work": "DMS"
+     },
+     {
+      "station": "SM",
+      "work": "SM"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1.07E-1.07E",
+    "name": "Dr.Side LHS",
+    "material": "PLPB Pumic Grey(BSL)",
+    "size": "325 × 125 × 18",
+    "qty": 2,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1.07F-1.07F",
+    "name": "Dr.Side RHS",
+    "material": "PLPB Pumic Grey(BSL)",
+    "size": "325 × 125 × 18",
+    "qty": 2,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1.07G-1.07G",
+    "name": "Drawer Back",
+    "material": "PLPB Pumic Grey(BSL)",
+    "size": "465.5 × 120 × 18",
+    "qty": 2,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1.07H-1.07H",
+    "name": "Drawer Bottom",
+    "material": "PLPB-Pumic Grey (OSL)",
+    "size": "478.5 × 314 × 9",
+    "qty": 2,
+    "route": [
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1.08A-1.08A",
+    "name": "Back Dummy Fascia",
+    "material": "Teak Wood-EL",
+    "size": "527.5 × 148 × 18",
+    "qty": 2,
+    "route": [
+     {
+      "station": "ROVER",
+      "work": "R"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1.08B-1.08B",
+    "name": "Long Beading",
+    "material": "Teak Wood-EL",
+    "size": "464.5 × 15 × 15",
+    "qty": 4,
+    "route": [
+     {
+      "station": "DMS",
+      "work": "DMS"
+     },
+     {
+      "station": "SM",
+      "work": "SM"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1.08C-1.08C",
+    "name": "Beading",
+    "material": "Teak Wood-EL",
+    "size": "97 × 15 × 15",
+    "qty": 4,
+    "route": [
+     {
+      "station": "DMS",
+      "work": "DMS"
+     },
+     {
+      "station": "SM",
+      "work": "SM"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "sku": "Ferris (Nisha) BST-R0-Veneer",
+  "parts": [
+   {
+    "code": "1A-1A",
+    "name": "Top Panel",
+    "material": "Sheesham veneer + 18mm MDF + Bal Veneer",
+    "size": "536 × 419 × 18",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "HR",
+      "work": "HR C8"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1B-1B",
+    "name": "LHS Side Panel",
+    "material": "Sheesham veneer+ 18mm PLY + Teak veneer",
+    "size": "380 × 347 × 18",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1C-1C",
+    "name": "Front Leg LH",
+    "material": "Sheesham pawa",
+    "size": "450 × 38 × 38",
+    "qty": 1,
+    "route": [
+     {
+      "station": "BACCI",
+      "work": "Bacci"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1D-1D",
+    "name": "Back Leg LH",
+    "material": "Sheesham pawa",
+    "size": "450 × 38 × 38",
+    "qty": 1,
+    "route": [
+     {
+      "station": "BACCI",
+      "work": "Bacci"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1E-1E",
+    "name": "RHS Side Panel",
+    "material": "Sheesham veneer + 18mm PLY + Teak veneer",
+    "size": "380 × 347 × 18",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1F-1F",
+    "name": "Front Leg RH",
+    "material": "Sheesham pawa",
+    "size": "450 × 38 × 38",
+    "qty": 1,
+    "route": [
+     {
+      "station": "BACCI",
+      "work": "Bacci"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1G-1G",
+    "name": "Back Leg RH",
+    "material": "Sheesham pawa",
+    "size": "450 × 38 × 38",
+    "qty": 1,
+    "route": [
+     {
+      "station": "BACCI",
+      "work": "Bacci"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1H-1H",
+    "name": "Back Panel",
+    "material": "RAW PLY",
+    "size": "440 × 380 × 18",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1I-1I",
+    "name": "Shelf",
+    "material": "Sheesham veneer + 18mm PLY + Bal Veneer",
+    "size": "440 × 349 × 18",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1J-1J",
+    "name": "TOP Support Beading",
+    "material": "Sheesham wood - EL",
+    "size": "440 × 25 × 16",
+    "qty": 1,
+    "route": [
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "1K-1K",
+    "name": "Small support beading",
+    "material": "Sheesham wood - EL",
+    "size": "50 × 16 × 16",
+    "qty": 13,
+    "route": [
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "2A-2A",
+    "name": "Drawer Fascia",
+    "material": "Sheesham veneer + 18mm MDF + Bal Veneer",
+    "size": "436 × 210 × 18",
+    "qty": 1,
+    "route": [
+     {
+      "station": "ROVER",
+      "work": "R"
+     },
+     {
+      "station": "EDGE",
+      "work": "M.EB"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "2B-2B",
+    "name": "Drawer LHS Panel",
+    "material": "18mm PLPB + PG",
+    "size": "325 × 125 × 18",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "2C-2C",
+    "name": "Drawer RHS Panel",
+    "material": "18mm PLPB + PG",
+    "size": "325 × 125 × 18",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "2D-2D",
+    "name": "Drawer Back Panel",
+    "material": "18mm PLPB + PG",
+    "size": "378 × 120 × 18",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "2E-2E",
+    "name": "Drawer Bottom Panel",
+    "material": "9mm PLPB-OSL",
+    "size": "390 × 314 × 9",
+    "qty": 1,
+    "route": [
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "sku": "Syrma (Amaris) King HYD Bed_D0",
+  "parts": [
+   {
+    "code": "3-3A",
+    "name": "BACK SUPPORT",
+    "material": "SHEESHAM-PAGA",
+    "size": "779 × 38 × 38",
+    "qty": 2,
+    "route": [
+     {
+      "station": "VTAP",
+      "work": "VT-BBS"
+     }
+    ]
+   },
+   {
+    "code": "4-4A",
+    "name": "SUPPORT LEG_SMALL",
+    "material": "LVL",
+    "size": "255 × 60 × 40",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "PS",
+      "work": "PS"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "5-5A",
+    "name": "BOTTOM SUPPORT LEG",
+    "material": "LVL",
+    "size": "140 × 40 × 60",
+    "qty": 4,
+    "route": [
+     {
+      "station": "VTAP",
+      "work": "VT-BBS"
+     }
+    ]
+   },
+   {
+    "code": "8-8A",
+    "name": "SIDE PANEL RH",
+    "material": "SHEESHAM WOOD-EL",
+    "size": "1980 × 380 × 25",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "HS",
+      "work": "HS"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "8-8B",
+    "name": "SIDE PANEL PROFILE BEADING",
+    "material": "SHEESHAM WOOD-EL",
+    "size": "1980 × 25 × 16",
+    "qty": 2,
+    "route": [
+     {
+      "station": "HR",
+      "work": "HR R12"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "8-8C",
+    "name": "SIDE PANEL BEADING",
+    "material": "LVL",
+    "size": "800 × 21 × 21",
+    "qty": 2,
+    "route": [
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "9-9A",
+    "name": "SIDE PANEL LH",
+    "material": "SHEESHAM WOOD-EL",
+    "size": "1980 × 380 × 25",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "HS",
+      "work": "HS"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "9-9B",
+    "name": "SIDE PANEL PROFILE BEADING",
+    "material": "SHEESHAM WOOD-EL",
+    "size": "1980 × 25 × 16",
+    "qty": 2,
+    "route": [
+     {
+      "station": "HR",
+      "work": "HR R12"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "9-9C",
+    "name": "SIDE PANEL BEADING",
+    "material": "LVL",
+    "size": "800 × 21 × 21",
+    "qty": 2,
+    "route": [
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "10-10A",
+    "name": "FB PANEL",
+    "material": "SHEESHAM WOOD-EL",
+    "size": "1809 × 380 × 25",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "HS",
+      "work": "HS"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "10-10B",
+    "name": "HB & FB PROFILE BEADING",
+    "material": "SHEESHAM WOOD-EL",
+    "size": "1809 × 25 × 16",
+    "qty": 2,
+    "route": [
+     {
+      "station": "HR",
+      "work": "HR R12"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "10-10C",
+    "name": "HB & FB BEADING",
+    "material": "LVL",
+    "size": "630 × 21 × 21",
+    "qty": 2,
+    "route": [
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "11-11A",
+    "name": "FB LEG",
+    "material": "SHEESHAM WOOD-EL",
+    "size": "895 × 72 × 72",
+    "qty": 2,
+    "route": [
+     {
+      "station": "LATHE",
+      "work": "Lathe"
+     },
+     {
+      "station": "MORT",
+      "work": "M"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "12-12A",
+    "name": "HB TOP PANEL",
+    "material": "SHEESHAM WOOD-EL",
+    "size": "1809 × 395 × 25",
+    "qty": 1,
+    "route": [
+     {
+      "station": "ROVER",
+      "work": "R"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "12-12B",
+    "name": "HB & FB PROFILE BEADING",
+    "material": "SHEESHAM WOOD-EL",
+    "size": "1809 × 25 × 16",
+    "qty": 2,
+    "route": [
+     {
+      "station": "HR",
+      "work": "HR R12"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "13-13A",
+    "name": "HB BOTTOM PANEL",
+    "material": "SHEESHAM WOOD-EL",
+    "size": "1809 × 380 × 25",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "HS",
+      "work": "HS"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "13-13B",
+    "name": "HB & FB PROFILE BEADING",
+    "material": "SHEESHAM WOOD-EL",
+    "size": "1809 × 25 × 16",
+    "qty": 2,
+    "route": [
+     {
+      "station": "HR",
+      "work": "HR R12"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "13-13C",
+    "name": "HB BOTTOM FRONT PANEL-1",
+    "material": "BAL.V+PLY+BAL.V",
+    "size": "1770 × 80 × 18",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "13-13D",
+    "name": "HB BOTTOM FRONT PANEL-2",
+    "material": "BAL.V+PLY+BAL.V",
+    "size": "1770 × 100 × 18",
+    "qty": 1,
+    "route": [
+     {
+      "station": "KDT",
+      "work": "K"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "13-13E",
+    "name": "HB & FB BEADING",
+    "material": "LVL",
+    "size": "630 × 21 × 21",
+    "qty": 4,
+    "route": [
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "14-14A",
+    "name": "HB LEG BOTTOM RH",
+    "material": "SHEESHAM WOOD-EL",
+    "size": "1065 × 83 × 83",
+    "qty": 1,
+    "route": [
+     {
+      "station": "LATHE",
+      "work": "Lathe"
+     },
+     {
+      "station": "MORT",
+      "work": "M"
+     },
+     {
+      "station": "BACCI",
+      "work": "Bacci"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "14-14B",
+    "name": "HB LEG TOP",
+    "material": "SHEESHAM WOOD-EL",
+    "size": "600 × 72 × 72",
+    "qty": 1,
+    "route": [
+     {
+      "station": "LATHE",
+      "work": "Lathe"
+     },
+     {
+      "station": "BACCI",
+      "work": "Bacci"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "15-15A",
+    "name": "HB LEG BOTTOM LH",
+    "material": "SHEESHAM WOOD-EL",
+    "size": "1065 × 83 × 83",
+    "qty": 1,
+    "route": [
+     {
+      "station": "LATHE",
+      "work": "Lathe"
+     },
+     {
+      "station": "MORT",
+      "work": "M"
+     },
+     {
+      "station": "BACCI",
+      "work": "Bacci"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   },
+   {
+    "code": "15-15B",
+    "name": "HB LEG TOP",
+    "material": "SHEESHAM WOOD-EL",
+    "size": "600 × 72 × 72",
+    "qty": 1,
+    "route": [
+     {
+      "station": "LATHE",
+      "work": "Lathe"
+     },
+     {
+      "station": "BACCI",
+      "work": "Bacci"
+     },
+     {
+      "station": "SA",
+      "work": "SA"
+     }
+    ]
+   }
+  ]
+ }
+]

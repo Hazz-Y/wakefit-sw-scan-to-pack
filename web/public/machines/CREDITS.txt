@@ -1,0 +1,70 @@
+Photos of the machines.
+
+BEAM, COSTA, KDT, MORT, PR and ROVER were given by Wakefit.
+The others are free sample photos of a similar machine, not the machine in the shop. Replace them by a photo with the same file name.
+Licences: https://creativecommons.org/licenses/
+
+LATHE.jpg
+  "CNC Wood Lathe CNC Wood Turning Machine" by Liam Pitt, CC BY-SA 4.0
+  https://commons.wikimedia.org/w/index.php?curid=85772269
+  Changed: made smaller.
+
+PS.jpg
+  "Tablesaw 4' sliding table saw" by ToolSpirit, CC BY-SA 3.0
+  https://commons.wikimedia.org/w/index.php?curid=19653570
+  Changed: made smaller.
+
+DMS.jpg
+  "Compound sliding miter saw 3" by Puddin Tain, CC BY-SA 2.0
+  https://www.flickr.com/photos/155396095@N08/51633919636
+  Changed: made smaller.
+
+PADE.jpg
+  "Bell Pade 735 round end tenoner" by Kitmondo.com, CC BY 2.0
+  https://www.flickr.com/photos/129143611@N03/16083611268
+  Changed: made smaller.
+
+TENON.jpg
+  "Bell Pade 735 round end tenoner" by Kitmondo.com, CC BY 2.0
+  https://www.flickr.com/photos/129143611@N03/16083611268
+  Changed: made smaller.
+
+SM.jpg
+  "Spindle moulder.jpg" by VEBA MECCANICA SRL, Copyrighted free use
+  https://commons.wikimedia.org/wiki/File:Spindle_moulder.jpg
+  Changed: made smaller.
+
+EDGE.jpg
+  "Edge-banding-machine T280" by Freebirdcn, Public Domain Mark
+  https://www.flickr.com/photos/161866351@N07/30805603737
+  Changed: made smaller, cropped.
+
+HS.jpg
+  "Hand Saw - Wood & Metal, circa 1890s" by Museums Victoria, CC BY 4.0
+  https://collections.museumsvictoria.com.au/items/1092045
+  Changed: made smaller.
+
+PACK.jpg
+  "Transportadores de rodillos para cajas preparación de pedidos" by Tecnowey, CC BY-SA 3.0
+  https://commons.wikimedia.org/w/index.php?curid=25443302
+  Changed: made smaller.
+
+HR.jpg
+  "Router table.jpg" by AussieLegend, Public domain
+  https://commons.wikimedia.org/wiki/File:Router_table.jpg
+  Changed: made smaller.
+
+BACCI.jpg
+  "DynamicsTwinHead.jpg" by Cncsupport, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:DynamicsTwinHead.jpg
+  Changed: made smaller.
+
+VTAP.jpg
+  "Drill press being used..JPG" by Givememyusername, CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Drill_press_being_used..JPG
+  Changed: made smaller, cropped.
+
+SA.jpg
+  "Montage Kees Verhouden.jpg" by Elma Verhouden, Public domain
+  https://commons.wikimedia.org/wiki/File:Montage_Kees_Verhouden.jpg
+  Changed: made smaller.
