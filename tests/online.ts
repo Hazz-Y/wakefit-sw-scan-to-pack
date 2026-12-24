@@ -1,4 +1,4 @@
-/** The online version in a real browser, served as plain files like on Vercel. Run after: npm run build:online */
+/** The online version in a real browser, served as plain files like on Vercel. Run after: npm run build:online. SITE=https://... tests a live one. */
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
 import { existsSync, readFileSync, statSync } from 'node:fs';
@@ -7,7 +7,7 @@ import puppeteer, { type ElementHandle, type Page } from 'puppeteer-core';
 
 const root = join(import.meta.dirname, '..', 'build-online'), types: Record<string, string> = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.wasm': 'application/wasm', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg', '.png': 'image/png' };
 const web = createServer((q, s) => { let f = join(root, decodeURIComponent(q.url!.split('?')[0])); if (!existsSync(f) || statSync(f).isDirectory()) f = join(root, 'index.html'); s.setHeader('content-type', types[extname(f)] ?? 'application/octet-stream'); s.end(readFileSync(f)); });
-await new Promise<void>((r) => web.listen(0, '127.0.0.1', r)); const url = `http://127.0.0.1:${(web.address() as any).port}`;
+await new Promise<void>((r) => web.listen(0, '127.0.0.1', r)); const url = process.env.SITE ?? `http://127.0.0.1:${(web.address() as any).port}`;
 const exe = [process.env.CHROME_PATH, 'C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', '/usr/bin/google-chrome'].find((p) => p && existsSync(p));
 const b = await puppeteer.launch({ executablePath: exe, headless: true, args: ['--enable-gpu', '--ignore-gpu-blocklist'] }); const errors: string[] = []; const shots = process.env.SHOTS;
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
